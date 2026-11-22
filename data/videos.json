@@ -1,7 +1,12 @@
 {
-  "updated": "2026-10-11T16:09:29Z",
+  "updated": "2026-11-22T11:30:13Z",
   "channel_id": "UCf9oac1JySsLosuzmM9CkhQ",
   "videos": [
+    {
+      "id": "DSFoW--fBK8",
+      "title": "Ragas introduced by Sri. Mangalampalli Balmuralikrishna garu",
+      "published": "2026-11-22T03:30:39+00:00"
+    },
     {
       "id": "9aJMncODwTU",
       "title": "Karma is inevitable - SK Mahathi - GeethArthamu SangeethAnandamu",
@@ -71,11 +76,6 @@
       "id": "Z8m-Qy8aYcc",
       "title": "Why should we surrender to the almighty - SK Mahathi",
       "published": "2026-01-25T06:30:18+00:00"
-    },
-    {
-      "id": "GiamRtcNWcQ",
-      "title": "mI valla gunadosham Emi - SK Mahathi",
-      "published": "2026-01-24T06:30:12+00:00"
     }
   ]
 }
