@@ -1,7 +1,12 @@
 {
-  "updated": "2026-11-22T11:30:13Z",
+  "updated": "2026-11-30T13:48:35Z",
   "channel_id": "UCf9oac1JySsLosuzmM9CkhQ",
   "videos": [
+    {
+      "id": "0m2-dpx30zk",
+      "title": "Story of vinatAsuta !!!",
+      "published": "2026-11-30T03:30:10+00:00"
+    },
     {
       "id": "DSFoW--fBK8",
       "title": "Ragas introduced by Sri. Mangalampalli Balmuralikrishna garu",
@@ -71,11 +76,6 @@
       "id": "CAOqKo6rUeM",
       "title": "Neraval in carnatic music - SK Mahathi",
       "published": "2026-01-26T06:30:05+00:00"
-    },
-    {
-      "id": "Z8m-Qy8aYcc",
-      "title": "Why should we surrender to the almighty - SK Mahathi",
-      "published": "2026-01-25T06:30:18+00:00"
     }
   ]
 }
